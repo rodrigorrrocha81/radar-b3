@@ -1,30 +1,29 @@
 {
- "gerado_em": "2026-11-28T08:59",
+ "gerado_em": "2026-11-30T20:25",
  "selic_pct": 13.75,
  "ativos": [
   {
    "ativo": "PETR4",
-   "data": "2026-11-27",
-   "preco": 42.14,
-   "var_dia_pct": -2.43,
-   "var_21d_pct": -20.17,
-   "mm21": 45.36,
-   "mm50": 49.87,
-   "mm200": 44.96,
-   "dist_mm50_pct": -15.51,
-   "ifr14": 35.0,
+   "data": "2026-11-30",
+   "preco": 41.83,
+   "var_dia_pct": -0.74,
+   "var_21d_pct": -20.34,
+   "mm21": 44.85,
+   "mm50": 49.74,
+   "mm200": 44.99,
+   "dist_mm50_pct": -15.9,
+   "ifr14": 34.2,
    "ifr_leitura": "neutro",
-   "atr14": 1.83,
-   "atr_pct": 4.34,
-   "vol20_pct": 41.4,
+   "atr14": 1.8,
+   "atr_pct": 4.3,
+   "vol20_pct": 41.3,
    "vol_1ano_pct": 32.4,
    "suporte_20d": 40.41,
    "resistencia_20d": 53.66,
-   "volume_vs_media20": 1.22,
+   "volume_vs_media20": 1.04,
    "tendencia": "lateral",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -143,10 +142,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     41.17,
      41.65,
      41.76,
      41.18,
@@ -265,10 +264,10 @@
      40.55,
      41.36,
      43.19,
-     42.14
+     42.14,
+     41.83
     ],
     "mm50": [
-     46.15,
      46.03,
      45.87,
      45.7,
@@ -387,7 +386,8 @@
      50.31,
      50.16,
      50.04,
-     49.87
+     49.87,
+     49.74
     ]
    },
    "opcoes": {
@@ -599,7 +599,7 @@
     "vencimento_ref": "2026-12-18",
     "vi_vs_vol_ano": 1.03,
     "leitura_vi": "em linha",
-    "vi_vs_vol20": 0.8,
+    "vi_vs_vol20": 0.81,
     "n_liquidas": 30
    },
    "fundamentos": {
@@ -611,7 +611,7 @@
     "patrimonio": 505631000000.0,
     "acoes": 12888732761.0,
     "lpa": 10.89,
-    "p_l": 3.9,
+    "p_l": 3.8,
     "p_vp": 1.07,
     "roe_pct": 27.8,
     "cresc_lucro_pct": 32.0,
@@ -620,7 +620,7 @@
     "divida_liquida": 299869000000.0,
     "div_liq_ebit": 1.49,
     "proventos_12m": 3.66,
-    "dividend_yield_pct": 8.7,
+    "dividend_yield_pct": 8.8,
     "ultimos_proventos": [
      {
       "data": "2026-08-24",
@@ -643,6 +643,30 @@
     "proximo_balanco_estimado": "2027-03-05",
     "eventos_30d": [
      {
+      "data": "2026-11-23",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Plano de Negócios Petrobras 2027- 2031",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592801&numSequencia=1117507&numVersao=1"
+     },
+     {
+      "data": "2026-11-23",
+      "categoria": "Fato Relevante",
+      "assunto": "Petrobras informa sobre remuneração extraordinária aos acionistas",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592677&numSequencia=1117383&numVersao=1"
+     },
+     {
+      "data": "2026-11-23",
+      "categoria": "Fato Relevante",
+      "assunto": "Petrobras retorna ao setor de etanol com aquisição de participação em produtora no Centro-Oeste",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592757&numSequencia=1117463&numVersao=1"
+     },
+     {
+      "data": "2026-11-23",
+      "categoria": "Fato Relevante",
+      "assunto": "Petrobras aprova Plano de Negócios 2027-2031",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592762&numSequencia=1117468&numVersao=2"
+     },
+     {
       "data": "2026-11-17",
       "categoria": "Comunicado ao Mercado",
       "assunto": "Relatório Fiscal 3T26",
@@ -653,34 +677,10 @@
       "categoria": "Comunicado ao Mercado",
       "assunto": "Notícia divulgada na mídia",
       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590178&numSequencia=1114884&numVersao=1"
-     },
-     {
-      "data": "2026-11-16",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Petrobras recebe pagamento de novas parcelas do Programa de Subvenção Econômica do diesel",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590187&numSequencia=1114893&numVersao=1"
-     },
-     {
-      "data": "2026-11-16",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Petrobras convida para seu webcast sobre o Plano de Negócios 2027-2031",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590212&numSequencia=1114918&numVersao=1"
-     },
-     {
-      "data": "2026-11-12",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Petrobras celebra acordo para assumir 100% da Logum",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588095&numSequencia=1112801&numVersao=1"
-     },
-     {
-      "data": "2026-11-10",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Desempenho 3T26",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587572&numSequencia=1112278&numVersao=1"
      }
     ],
     "provento_anunciado_30d": true,
-    "dias_ate_balanco": 97,
+    "dias_ate_balanco": 95,
     "alertas": [
      "provento anunciado nos últimos 30 dias: confira a data-com (strikes podem ser ajustados)"
     ]
@@ -688,27 +688,26 @@
   },
   {
    "ativo": "VALE3",
-   "data": "2026-11-27",
-   "preco": 57.19,
-   "var_dia_pct": -2.62,
-   "var_21d_pct": -9.22,
-   "mm21": 60.98,
-   "mm50": 65.44,
-   "mm200": 76.38,
-   "dist_mm50_pct": -12.61,
-   "ifr14": 36.6,
+   "data": "2026-11-30",
+   "preco": 57.6,
+   "var_dia_pct": 0.72,
+   "var_21d_pct": -6.16,
+   "mm21": 60.8,
+   "mm50": 65.13,
+   "mm200": 76.24,
+   "dist_mm50_pct": -11.56,
+   "ifr14": 38.1,
    "ifr_leitura": "neutro",
-   "atr14": 2.04,
-   "atr_pct": 3.57,
-   "vol20_pct": 42.8,
+   "atr14": 1.98,
+   "atr_pct": 3.43,
+   "vol20_pct": 42.4,
    "vol_1ano_pct": 30.1,
    "suporte_20d": 54.61,
    "resistencia_20d": 66.3,
-   "volume_vs_media20": 1.35,
+   "volume_vs_media20": 1.61,
    "tendencia": "baixa",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -827,10 +826,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     78.5,
      77.7,
      78.8,
      79.17,
@@ -949,10 +948,10 @@
      55.19,
      56.9,
      58.73,
-     57.19
+     57.19,
+     57.6
     ],
     "mm50": [
-     83.13,
      83.1,
      83.1,
      83.09,
@@ -1071,7 +1070,8 @@
      66.55,
      66.12,
      65.79,
-     65.44
+     65.44,
+     65.13
     ]
    },
    "opcoes": {
@@ -1295,7 +1295,7 @@
     "patrimonio": 199718000000.0,
     "acoes": 4072366000.0,
     "lpa": 0.54,
-    "p_l": 106.4,
+    "p_l": 107.2,
     "p_vp": 1.17,
     "roe_pct": 1.1,
     "cresc_lucro_pct": -33.3,
@@ -1304,7 +1304,7 @@
     "divida_liquida": 67850000000.0,
     "div_liq_ebit": 2.69,
     "proventos_12m": 5.61,
-    "dividend_yield_pct": 9.8,
+    "dividend_yield_pct": 9.7,
     "ultimos_proventos": [
      {
       "data": "2026-08-12",
@@ -1318,6 +1318,18 @@
     "proximo_balanco_ref": "2026-12-31",
     "proximo_balanco_estimado": "2027-03-12",
     "eventos_30d": [
+     {
+      "data": "2026-11-24",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Vale informa sobre o Vale Day 2026",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593038&numSequencia=1117744&numVersao=1"
+     },
+     {
+      "data": "2026-11-23",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Vale informa sobre retomada parcial de operações na mina de Viga",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592674&numSequencia=1117380&numVersao=1"
+     },
      {
       "data": "2026-11-10",
       "categoria": "Comunicado ao Mercado",
@@ -1341,42 +1353,35 @@
       "categoria": "Comunicado ao Mercado",
       "assunto": "Política de Sanções e Controles de Exportação",
       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585790&numSequencia=1110496&numVersao=1"
-     },
-     {
-      "data": "2026-10-30",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Desempenho da Vale no 3T26",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1582008&numSequencia=1106714&numVersao=1"
      }
     ],
     "provento_anunciado_30d": false,
-    "dias_ate_balanco": 104,
+    "dias_ate_balanco": 102,
     "alertas": []
    }
   },
   {
    "ativo": "ITUB4",
-   "data": "2026-11-27",
-   "preco": 42.73,
-   "var_dia_pct": 0.4,
-   "var_21d_pct": 3.74,
-   "mm21": 40.6,
-   "mm50": 43.57,
-   "mm200": 42.69,
-   "dist_mm50_pct": -1.94,
-   "ifr14": 54.6,
+   "data": "2026-11-30",
+   "preco": 43.82,
+   "var_dia_pct": 2.55,
+   "var_21d_pct": 10.16,
+   "mm21": 40.79,
+   "mm50": 43.6,
+   "mm200": 42.66,
+   "dist_mm50_pct": 0.51,
+   "ifr14": 59.3,
    "ifr_leitura": "neutro",
-   "atr14": 1.37,
-   "atr_pct": 3.21,
-   "vol20_pct": 32.0,
-   "vol_1ano_pct": 32.1,
+   "atr14": 1.35,
+   "atr_pct": 3.09,
+   "vol20_pct": 32.7,
+   "vol_1ano_pct": 32.2,
    "suporte_20d": 38.11,
    "resistencia_20d": 44.8,
-   "volume_vs_media20": 1.39,
-   "tendencia": "lateral",
+   "volume_vs_media20": 1.26,
+   "tendencia": "alta",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -1495,10 +1500,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     39.22,
      39.36,
      40.5,
      40.6,
@@ -1617,10 +1622,10 @@
      39.74,
      40.01,
      42.56,
-     42.73
+     42.73,
+     43.82
     ],
     "mm50": [
-     42.16,
      42.1,
      42.09,
      42.07,
@@ -1739,7 +1744,8 @@
      43.62,
      43.57,
      43.57,
-     43.57
+     43.57,
+     43.6
     ]
    },
    "opcoes": {
@@ -1831,7 +1837,7 @@
     "vencimento_ref": "2026-12-18",
     "vi_vs_vol_ano": 1.07,
     "leitura_vi": "em linha",
-    "vi_vs_vol20": 1.08,
+    "vi_vs_vol20": 1.05,
     "n_liquidas": 4
    },
    "fundamentos": {
@@ -1843,12 +1849,12 @@
     "patrimonio": 239262000000.0,
     "acoes": 11022026000.0,
     "lpa": 4.33,
-    "p_l": 9.9,
-    "p_vp": 1.97,
+    "p_l": 10.1,
+    "p_vp": 2.02,
     "roe_pct": 20.0,
     "cresc_lucro_pct": 8.8,
     "proventos_12m": 3.06,
-    "dividend_yield_pct": 7.2,
+    "dividend_yield_pct": 7.0,
     "ultimos_proventos": [
      {
       "data": "2026-11-03",
@@ -1908,33 +1914,32 @@
      }
     ],
     "provento_anunciado_30d": false,
-    "dias_ate_balanco": 76,
+    "dias_ate_balanco": 74,
     "alertas": []
    }
   },
   {
    "ativo": "BBDC4",
-   "data": "2026-11-27",
-   "preco": 16.07,
-   "var_dia_pct": 1.52,
-   "var_21d_pct": 2.16,
-   "mm21": 14.32,
-   "mm50": 17.28,
-   "mm200": 18.28,
-   "dist_mm50_pct": -6.98,
-   "ifr14": 55.2,
+   "data": "2026-11-30",
+   "preco": 16.05,
+   "var_dia_pct": -0.12,
+   "var_21d_pct": 9.33,
+   "mm21": 14.38,
+   "mm50": 17.23,
+   "mm200": 18.26,
+   "dist_mm50_pct": -6.86,
+   "ifr14": 55.0,
    "ifr_leitura": "neutro",
-   "atr14": 0.71,
-   "atr_pct": 4.44,
-   "vol20_pct": 53.2,
+   "atr14": 0.7,
+   "atr_pct": 4.38,
+   "vol20_pct": 51.1,
    "vol_1ano_pct": 41.5,
    "suporte_20d": 13.44,
    "resistencia_20d": 16.9,
-   "volume_vs_media20": 2.3,
+   "volume_vs_media20": 1.27,
    "tendencia": "baixa",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -2053,10 +2058,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     17.43,
      17.26,
      17.68,
      17.8,
@@ -2175,10 +2180,10 @@
      13.62,
      14.19,
      15.83,
-     16.07
+     16.07,
+     16.05
     ],
     "mm50": [
-     18.85,
      18.82,
      18.81,
      18.79,
@@ -2297,7 +2302,8 @@
      17.46,
      17.37,
      17.32,
-     17.28
+     17.28,
+     17.23
     ]
    },
    "opcoes": {
@@ -2449,7 +2455,7 @@
     "vencimento_ref": "2026-12-18",
     "vi_vs_vol_ano": 0.92,
     "leitura_vi": "em linha",
-    "vi_vs_vol20": 0.72,
+    "vi_vs_vol20": 0.75,
     "n_liquidas": 7
    },
    "fundamentos": {
@@ -2487,35 +2493,41 @@
     ],
     "proximo_balanco_ref": "2026-12-31",
     "proximo_balanco_estimado": "2027-03-25",
-    "eventos_30d": [],
+    "eventos_30d": [
+     {
+      "data": "2026-11-26",
+      "categoria": "Fato Relevante",
+      "assunto": "INDICAÇÃO PARA O CARGO DE MINISTRO DE ESTADO DA FAZENDA",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594285&numSequencia=1118991&numVersao=1"
+     }
+    ],
     "provento_anunciado_30d": false,
-    "dias_ate_balanco": 117,
+    "dias_ate_balanco": 115,
     "alertas": []
    }
   },
   {
    "ativo": "BBAS3",
-   "data": "2026-11-27",
-   "preco": 16.9,
-   "var_dia_pct": 2.18,
-   "var_21d_pct": -2.76,
+   "data": "2026-11-30",
+   "preco": 16.68,
+   "var_dia_pct": -1.3,
+   "var_21d_pct": -0.66,
    "mm21": 15.81,
-   "mm50": 20.02,
-   "mm200": 21.41,
-   "dist_mm50_pct": -15.57,
-   "ifr14": 48.8,
+   "mm50": 19.9,
+   "mm200": 21.37,
+   "dist_mm50_pct": -16.16,
+   "ifr14": 47.3,
    "ifr_leitura": "neutro",
-   "atr14": 0.97,
-   "atr_pct": 5.72,
-   "vol20_pct": 61.7,
-   "vol_1ano_pct": 49.6,
+   "atr14": 0.94,
+   "atr_pct": 5.65,
+   "vol20_pct": 61.5,
+   "vol_1ano_pct": 49.5,
    "suporte_20d": 14.02,
    "resistencia_20d": 18.6,
-   "volume_vs_media20": 2.2,
+   "volume_vs_media20": 0.94,
    "tendencia": "baixa",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -2634,10 +2646,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     19.11,
      19.0,
      19.41,
      19.46,
@@ -2756,10 +2768,10 @@
      14.18,
      14.69,
      16.54,
-     16.9
+     16.9,
+     16.68
     ],
     "mm50": [
-     22.07,
      21.99,
      21.93,
      21.87,
@@ -2878,7 +2890,8 @@
      20.39,
      20.23,
      20.12,
-     20.02
+     20.02,
+     19.89
     ]
    },
    "opcoes": {
@@ -3102,8 +3115,8 @@
     "patrimonio": 186146636000.0,
     "acoes": 5709020778.0,
     "lpa": 2.48,
-    "p_l": 6.8,
-    "p_vp": 0.52,
+    "p_l": 6.7,
+    "p_vp": 0.51,
     "roe_pct": 7.6,
     "cresc_lucro_pct": -24.5,
     "proventos_12m": 0.65,
@@ -3130,32 +3143,44 @@
     "proximo_balanco_estimado": "2027-02-11",
     "eventos_30d": [
      {
+      "data": "2026-11-26",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Apresentação Institucional 3T26",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594121&numSequencia=1118827&numVersao=1"
+     },
+     {
+      "data": "2026-11-26",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Notícia divulgada na Mídia - Ofício 328/2026",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594275&numSequencia=1118981&numVersao=1"
+     },
+     {
+      "data": "2026-11-24",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Notícia divulgada na Mídia - Ofício 309/2026",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593223&numSequencia=1117929&numVersao=1"
+     },
+     {
+      "data": "2026-11-24",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Notícia divulgada na Mídia - Ofício 319/2026",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593225&numSequencia=1117931&numVersao=1"
+     },
+     {
+      "data": "2026-11-24",
+      "categoria": "Comunicado ao Mercado",
+      "assunto": "Notícia divulgada na Mídia - Ofício 311/2026",
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593229&numSequencia=1117935&numVersao=1"
+     },
+     {
       "data": "2026-11-12",
       "categoria": "Comunicado ao Mercado",
       "assunto": "Apresentação do Resultado 3T26",
       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588142&numSequencia=1112848&numVersao=2"
-     },
-     {
-      "data": "2026-11-11",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Apresentação do Resultado 3T26",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587989&numSequencia=1112695&numVersao=1"
-     },
-     {
-      "data": "2026-11-11",
-      "categoria": "Fato Relevante",
-      "assunto": "Remuneração aos acionistas para 2026 e 2027",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587981&numSequencia=1112687&numVersao=1"
-     },
-     {
-      "data": "2026-11-11",
-      "categoria": "Fato Relevante",
-      "assunto": "Projeções 2026 - revisadas",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587982&numSequencia=1112688&numVersao=1"
      }
     ],
     "provento_anunciado_30d": true,
-    "dias_ate_balanco": 75,
+    "dias_ate_balanco": 73,
     "alertas": [
      "provento anunciado nos últimos 30 dias: confira a data-com (strikes podem ser ajustados)"
     ]
@@ -3163,27 +3188,26 @@
   },
   {
    "ativo": "B3SA3",
-   "data": "2026-11-27",
-   "preco": 17.23,
-   "var_dia_pct": 6.62,
-   "var_21d_pct": 11.88,
-   "mm21": 14.62,
+   "data": "2026-11-30",
+   "preco": 17.25,
+   "var_dia_pct": 0.12,
+   "var_21d_pct": 17.43,
+   "mm21": 14.75,
    "mm50": 17.85,
    "mm200": 16.93,
-   "dist_mm50_pct": -3.49,
-   "ifr14": 58.9,
+   "dist_mm50_pct": -3.34,
+   "ifr14": 59.0,
    "ifr_leitura": "neutro",
-   "atr14": 0.97,
-   "atr_pct": 5.63,
-   "vol20_pct": 56.5,
+   "atr14": 0.95,
+   "atr_pct": 5.48,
+   "vol20_pct": 54.4,
    "vol_1ano_pct": 62.9,
    "suporte_20d": 13.15,
    "resistencia_20d": 18.37,
-   "volume_vs_media20": 1.95,
+   "volume_vs_media20": 1.71,
    "tendencia": "lateral",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -3302,10 +3326,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     15.39,
      15.12,
      15.44,
      15.23,
@@ -3424,10 +3448,10 @@
      14.18,
      14.58,
      16.16,
-     17.23
+     17.23,
+     17.25
     ],
     "mm50": [
-     17.7,
      17.64,
      17.61,
      17.57,
@@ -3546,6 +3570,7 @@
      17.93,
      17.88,
      17.86,
+     17.85,
      17.85
     ]
    },
@@ -3638,7 +3663,7 @@
     "vencimento_ref": "2026-12-18",
     "vi_vs_vol_ano": 1.02,
     "leitura_vi": "em linha",
-    "vi_vs_vol20": 1.13,
+    "vi_vs_vol20": 1.18,
     "n_liquidas": 4
    },
    "fundamentos": {
@@ -3707,33 +3732,32 @@
      }
     ],
     "provento_anunciado_30d": false,
-    "dias_ate_balanco": 90,
+    "dias_ate_balanco": 88,
     "alertas": []
    }
   },
   {
    "ativo": "ABEV3",
-   "data": "2026-11-27",
-   "preco": 16.26,
-   "var_dia_pct": -1.03,
-   "var_21d_pct": 4.43,
-   "mm21": 15.65,
-   "mm50": 15.82,
+   "data": "2026-11-30",
+   "preco": 16.02,
+   "var_dia_pct": -1.48,
+   "var_21d_pct": 5.26,
+   "mm21": 15.68,
+   "mm50": 15.83,
    "mm200": 15.73,
-   "dist_mm50_pct": 2.77,
-   "ifr14": 56.8,
+   "dist_mm50_pct": 1.21,
+   "ifr14": 52.3,
    "ifr_leitura": "neutro",
-   "atr14": 0.38,
+   "atr14": 0.37,
    "atr_pct": 2.33,
-   "vol20_pct": 28.0,
+   "vol20_pct": 22.6,
    "vol_1ano_pct": 27.3,
    "suporte_20d": 14.35,
    "resistencia_20d": 16.73,
-   "volume_vs_media20": 1.29,
+   "volume_vs_media20": 1.7,
    "tendencia": "alta",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -3852,10 +3876,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     16.21,
      16.28,
      16.64,
      16.61,
@@ -3974,10 +3998,10 @@
      16.1,
      15.81,
      16.43,
-     16.26
+     16.26,
+     16.02
     ],
     "mm50": [
-     15.71,
      15.74,
      15.78,
      15.82,
@@ -4096,7 +4120,8 @@
      15.8,
      15.8,
      15.81,
-     15.82
+     15.82,
+     15.83
     ]
    },
    "opcoes": {
@@ -4137,8 +4162,8 @@
     "patrimonio": 91441947000.0,
     "acoes": 15416487000.0,
     "lpa": 1.02,
-    "p_l": 15.9,
-    "p_vp": 2.74,
+    "p_l": 15.7,
+    "p_vp": 2.7,
     "roe_pct": 17.2,
     "cresc_lucro_pct": 2.2,
     "margem_liquida_pct": 17.7,
@@ -4146,7 +4171,7 @@
     "divida_liquida": -19199355000.0,
     "div_liq_ebit": -0.82,
     "proventos_12m": 0.85,
-    "dividend_yield_pct": 5.2,
+    "dividend_yield_pct": 5.3,
     "ultimos_proventos": [
      {
       "data": "2026-09-22",
@@ -4163,48 +4188,34 @@
     ],
     "proximo_balanco_ref": "2026-12-31",
     "proximo_balanco_estimado": "2027-02-12",
-    "eventos_30d": [
-     {
-      "data": "2026-10-29",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Apresentação Call de Resultados do Terceiro Trimestre de 2026",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581541&numSequencia=1106247&numVersao=1"
-     },
-     {
-      "data": "2026-10-29",
-      "categoria": "Fato Relevante",
-      "assunto": "Aquisição de Ações de Emissão da Própria Companhia",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581367&numSequencia=1106073&numVersao=1"
-     }
-    ],
+    "eventos_30d": [],
     "provento_anunciado_30d": false,
-    "dias_ate_balanco": 76,
+    "dias_ate_balanco": 74,
     "alertas": []
    }
   },
   {
    "ativo": "WEGE3",
-   "data": "2026-11-27",
-   "preco": 49.87,
-   "var_dia_pct": -2.9,
-   "var_21d_pct": 8.04,
-   "mm21": 50.09,
-   "mm50": 49.73,
-   "mm200": 47.86,
-   "dist_mm50_pct": 0.27,
-   "ifr14": 49.8,
+   "data": "2026-11-30",
+   "preco": 50.43,
+   "var_dia_pct": 1.12,
+   "var_21d_pct": 6.84,
+   "mm21": 50.24,
+   "mm50": 49.72,
+   "mm200": 47.84,
+   "dist_mm50_pct": 1.43,
+   "ifr14": 52.1,
    "ifr_leitura": "neutro",
-   "atr14": 1.77,
-   "atr_pct": 3.55,
-   "vol20_pct": 36.7,
+   "atr14": 1.72,
+   "atr_pct": 3.4,
+   "vol20_pct": 33.6,
    "vol_1ano_pct": 31.4,
-   "suporte_20d": 46.97,
+   "suporte_20d": 47.17,
    "resistencia_20d": 52.5,
-   "volume_vs_media20": 1.06,
+   "volume_vs_media20": 1.11,
    "tendencia": "alta",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -4323,10 +4334,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     43.33,
      42.39,
      42.35,
      42.61,
@@ -4445,10 +4456,10 @@
      50.2,
      49.65,
      51.36,
-     49.87
+     49.87,
+     50.43
     ],
     "mm50": [
-     46.2,
      46.09,
      45.99,
      45.86,
@@ -4567,7 +4578,8 @@
      49.78,
      49.74,
      49.76,
-     49.73
+     49.73,
+     49.72
     ]
    },
    "opcoes": {
@@ -4608,8 +4620,8 @@
     "patrimonio": 21367143000.0,
     "acoes": 4195829691.0,
     "lpa": 1.49,
-    "p_l": 33.4,
-    "p_vp": 9.79,
+    "p_l": 33.8,
+    "p_vp": 9.9,
     "roe_pct": 29.3,
     "cresc_lucro_pct": -2.2,
     "margem_liquida_pct": 15.4,
@@ -4644,42 +4656,35 @@
       "categoria": "Comunicado ao Mercado",
       "assunto": "Aquisição de terreno para expansão das operações na Índia",
       "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583624&numSequencia=1108330&numVersao=1"
-     },
-     {
-      "data": "2026-10-29",
-      "categoria": "Comunicado ao Mercado",
-      "assunto": "Transcrição da Teleconferência de Resultados do 3T26",
-      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581597&numSequencia=1106303&numVersao=1"
      }
     ],
     "provento_anunciado_30d": false,
-    "dias_ate_balanco": 89,
+    "dias_ate_balanco": 87,
     "alertas": []
    }
   },
   {
    "ativo": "PRIO3",
-   "data": "2026-11-27",
-   "preco": 61.93,
-   "var_dia_pct": -0.83,
-   "var_21d_pct": -12.07,
-   "mm21": 63.08,
-   "mm50": 64.34,
-   "mm200": 61.71,
-   "dist_mm50_pct": -3.74,
-   "ifr14": 46.5,
+   "data": "2026-11-30",
+   "preco": 63.05,
+   "var_dia_pct": 1.81,
+   "var_21d_pct": -12.06,
+   "mm21": 62.67,
+   "mm50": 64.35,
+   "mm200": 61.77,
+   "dist_mm50_pct": -2.02,
+   "ifr14": 49.7,
    "ifr_leitura": "neutro",
-   "atr14": 2.41,
-   "atr_pct": 3.89,
-   "vol20_pct": 48.6,
+   "atr14": 2.35,
+   "atr_pct": 3.73,
+   "vol20_pct": 49.2,
    "vol_1ano_pct": 38.3,
    "suporte_20d": 56.9,
    "resistencia_20d": 71.78,
-   "volume_vs_media20": 0.93,
+   "volume_vs_media20": 0.78,
    "tendencia": "lateral",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -4798,10 +4803,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     61.8,
      62.88,
      62.05,
      61.34,
@@ -4920,10 +4925,10 @@
      59.6,
      60.5,
      62.45,
-     61.93
+     61.93,
+     63.05
     ],
     "mm50": [
-     65.43,
      65.31,
      65.13,
      64.92,
@@ -5042,7 +5047,8 @@
      64.52,
      64.44,
      64.41,
-     64.34
+     64.34,
+     64.35
     ]
    },
    "opcoes": {
@@ -5134,7 +5140,7 @@
     "vencimento_ref": "2026-12-18",
     "vi_vs_vol_ano": 0.95,
     "leitura_vi": "em linha",
-    "vi_vs_vol20": 0.75,
+    "vi_vs_vol20": 0.74,
     "n_liquidas": 4
    },
    "fundamentos": {
@@ -5146,8 +5152,8 @@
     "patrimonio": 30852862000.0,
     "acoes": 792111206.0,
     "lpa": 7.77,
-    "p_l": 8.0,
-    "p_vp": 1.59,
+    "p_l": 8.1,
+    "p_vp": 1.62,
     "roe_pct": 20.0,
     "cresc_lucro_pct": 125.9,
     "margem_liquida_pct": 23.5,
@@ -5160,6 +5166,12 @@
     "proximo_balanco_ref": "2026-12-31",
     "proximo_balanco_estimado": "2027-03-10",
     "eventos_30d": [
+     {
+      "data": "2026-11-23",
+      "categoria": "Calendário de Eventos Corporativos",
+      "assunto": NaN,
+      "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592660&numSequencia=1117366&numVersao=1"
+     },
      {
       "data": "2026-11-05",
       "categoria": "Comunicado ao Mercado",
@@ -5174,33 +5186,32 @@
      }
     ],
     "provento_anunciado_30d": false,
-    "dias_ate_balanco": 102,
+    "dias_ate_balanco": 100,
     "alertas": []
    }
   },
   {
    "ativo": "BOVA11",
-   "data": "2026-11-27",
-   "preco": 174.01,
-   "var_dia_pct": -0.28,
-   "var_21d_pct": 0.58,
-   "mm21": 166.74,
-   "mm50": 181.38,
-   "mm200": 177.68,
-   "dist_mm50_pct": -4.06,
-   "ifr14": 52.5,
+   "data": "2026-11-30",
+   "preco": 175.97,
+   "var_dia_pct": 1.13,
+   "var_21d_pct": 4.45,
+   "mm21": 167.09,
+   "mm50": 181.25,
+   "mm200": 177.65,
+   "dist_mm50_pct": -2.91,
+   "ifr14": 55.1,
    "ifr_leitura": "neutro",
-   "atr14": 4.66,
-   "atr_pct": 2.68,
-   "vol20_pct": 29.1,
+   "atr14": 4.49,
+   "atr_pct": 2.55,
+   "vol20_pct": 28.8,
    "vol_1ano_pct": 26.7,
    "suporte_20d": 161.48,
    "resistencia_20d": 180.45,
-   "volume_vs_media20": 2.27,
+   "volume_vs_media20": 0.66,
    "tendencia": "lateral",
    "historico": {
     "datas": [
-     "2026-06-09",
      "2026-06-10",
      "2026-06-11",
      "2026-06-12",
@@ -5319,10 +5330,10 @@
      "2026-11-24",
      "2026-11-25",
      "2026-11-26",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-11-30"
     ],
     "fech": [
-     166.42,
      165.82,
      168.7,
      167.92,
@@ -5441,10 +5452,10 @@
      161.49,
      164.01,
      174.49,
-     174.01
+     174.01,
+     175.97
     ],
     "mm50": [
-     180.36,
      180.08,
      179.9,
      179.68,
@@ -5563,7 +5574,8 @@
      182.14,
      181.74,
      181.58,
-     181.38
+     181.38,
+     181.25
     ]
    },
    "opcoes": {
@@ -5775,7 +5787,7 @@
     "vencimento_ref": "2026-12-18",
     "vi_vs_vol_ano": 0.86,
     "leitura_vi": "em linha",
-    "vi_vs_vol20": 0.79,
+    "vi_vs_vol20": 0.8,
     "n_liquidas": 51
    }
   }
@@ -5932,8 +5944,8 @@
     "roe_pct": 27.8,
     "p_l": 3.9,
     "balanco": "2026-09-30",
-    "preco_hoje": 42.14,
-    "var_desde_troca_pct": -1.2
+    "preco_hoje": 41.83,
+    "var_desde_troca_pct": -2.0
    },
    {
     "ticker": "VBBR3",
@@ -5942,8 +5954,8 @@
     "roe_pct": 27.9,
     "p_l": 5.1,
     "balanco": "2026-09-30",
-    "preco_hoje": 34.17,
-    "var_desde_troca_pct": 13.4
+    "preco_hoje": 34.31,
+    "var_desde_troca_pct": 13.9
    },
    {
     "ticker": "DIRR3",
@@ -5952,8 +5964,8 @@
     "roe_pct": 27.9,
     "p_l": 5.5,
     "balanco": "2026-09-30",
-    "preco_hoje": 10.34,
-    "var_desde_troca_pct": 18.3
+    "preco_hoje": 10.17,
+    "var_desde_troca_pct": 16.4
    },
    {
     "ticker": "POMO4",
@@ -5962,8 +5974,8 @@
     "roe_pct": 24.7,
     "p_l": 4.2,
     "balanco": "2026-09-30",
-    "preco_hoje": 3.78,
-    "var_desde_troca_pct": 4.4
+    "preco_hoje": 3.74,
+    "var_desde_troca_pct": 3.3
    },
    {
     "ticker": "BBSE3",
@@ -5972,8 +5984,8 @@
     "roe_pct": 68.2,
     "p_l": 7.8,
     "balanco": "2026-09-30",
-    "preco_hoje": 37.34,
-    "var_desde_troca_pct": 0.9
+    "preco_hoje": 38.16,
+    "var_desde_troca_pct": 3.2
    },
    {
     "ticker": "UGPA3",
@@ -5982,8 +5994,8 @@
     "roe_pct": 25.0,
     "p_l": 6.3,
     "balanco": "2026-09-30",
-    "preco_hoje": 32.47,
-    "var_desde_troca_pct": 3.5
+    "preco_hoje": 32.68,
+    "var_desde_troca_pct": 4.2
    },
    {
     "ticker": "PSSA3",
@@ -5992,8 +6004,8 @@
     "roe_pct": 22.0,
     "p_l": 7.6,
     "balanco": "2026-09-30",
-    "preco_hoje": 43.65,
-    "var_desde_troca_pct": -0.7
+    "preco_hoje": 45.5,
+    "var_desde_troca_pct": 3.5
    },
    {
     "ticker": "CMIG4",
@@ -6002,8 +6014,8 @@
     "roe_pct": 18.0,
     "p_l": 5.7,
     "balanco": "2026-09-30",
-    "preco_hoje": 11.32,
-    "var_desde_troca_pct": 3.5
+    "preco_hoje": 11.47,
+    "var_desde_troca_pct": 4.8
    },
    {
     "ticker": "CYRE3",
@@ -6012,8 +6024,8 @@
     "roe_pct": 15.0,
     "p_l": 4.1,
     "balanco": "2026-09-30",
-    "preco_hoje": 22.35,
-    "var_desde_troca_pct": 21.3
+    "preco_hoje": 22.99,
+    "var_desde_troca_pct": 24.7
    },
    {
     "ticker": "CXSE3",
@@ -6022,14 +6034,14 @@
     "roe_pct": 32.6,
     "p_l": 13.5,
     "balanco": "2026-09-30",
-    "preco_hoje": 20.52,
-    "var_desde_troca_pct": -0.2
+    "preco_hoje": 20.58,
+    "var_desde_troca_pct": 0.0
    }
   ],
   "analisadas": 42,
   "aprovadas_no_filtro": 32,
   "montada_em": "2026-11-21",
-  "var_media_desde_troca_pct": 6.3,
+  "var_media_desde_troca_pct": 7.2,
   "proxima_troca": "2027-04-01",
   "teste": {
    "periodo": "abril/2018 a novembro/2026",
@@ -6057,50 +6069,50 @@
    "pior_queda_bova11_pct": -46.9
   },
   "precos": {
-   "PETR4": 42.14,
-   "VALE3": 57.19,
-   "ITUB4": 42.73,
-   "BBDC4": 16.07,
-   "BBAS3": 16.9,
-   "B3SA3": 17.23,
-   "ABEV3": 16.26,
-   "WEGE3": 49.87,
-   "PRIO3": 61.93,
-   "ITSA4": 14.09,
-   "SBSP3": 29.95,
-   "EQTL3": 38.46,
-   "RENT3": 34.65,
-   "SUZB3": 51.98,
-   "GGBR4": 25.89,
-   "RADL3": 16.98,
-   "RDOR3": 39.57,
-   "LREN3": 10.4,
-   "MGLU3": 10.59,
-   "TIMS3": 21.96,
-   "VIVT3": 35.0,
-   "CMIG4": 11.32,
-   "BBSE3": 37.34,
-   "CXSE3": 20.52,
-   "HYPE3": 24.39,
-   "UGPA3": 32.47,
-   "VBBR3": 34.17,
-   "ENEV3": 29.38,
-   "TOTS3": 37.44,
-   "RAIL3": 17.8,
-   "CMIN3": 5.21,
-   "CSAN3": 3.85,
-   "EGIE3": 26.45,
-   "CPFE3": 45.26,
-   "CSMG3": 62.9,
-   "FLRY3": 24.3,
-   "MULT3": 30.11,
-   "CYRE3": 22.35,
-   "DIRR3": 10.34,
-   "POMO4": 3.78,
-   "PSSA3": 43.65,
-   "KLBN4": 3.36,
-   "TAEE4": 13.86,
-   "SANB4": 13.72
+   "PETR4": 41.83,
+   "VALE3": 57.6,
+   "ITUB4": 43.82,
+   "BBDC4": 16.05,
+   "BBAS3": 16.68,
+   "B3SA3": 17.25,
+   "ABEV3": 16.02,
+   "WEGE3": 50.43,
+   "PRIO3": 63.05,
+   "ITSA4": 14.45,
+   "SBSP3": 30.18,
+   "EQTL3": 38.85,
+   "RENT3": 34.87,
+   "SUZB3": 53.06,
+   "GGBR4": 26.29,
+   "RADL3": 17.57,
+   "RDOR3": 39.93,
+   "LREN3": 10.28,
+   "MGLU3": 12.16,
+   "TIMS3": 22.61,
+   "VIVT3": 35.39,
+   "CMIG4": 11.47,
+   "BBSE3": 38.16,
+   "CXSE3": 20.58,
+   "HYPE3": 25.13,
+   "UGPA3": 32.68,
+   "VBBR3": 34.31,
+   "ENEV3": 29.92,
+   "TOTS3": 37.55,
+   "RAIL3": 17.97,
+   "CMIN3": 5.29,
+   "CSAN3": 3.95,
+   "EGIE3": 27.05,
+   "CPFE3": 44.55,
+   "CSMG3": 64.29,
+   "FLRY3": 24.08,
+   "MULT3": 30.87,
+   "CYRE3": 22.99,
+   "DIRR3": 10.17,
+   "POMO4": 3.74,
+   "PSSA3": 45.5,
+   "KLBN4": 3.37,
+   "TAEE4": 13.98,
+   "SANB4": 13.76
   },
   "teste_realizar_lucro": {
    "sem_realizar": {

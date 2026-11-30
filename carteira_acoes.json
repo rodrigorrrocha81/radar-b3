@@ -8,8 +8,8 @@
    "roe_pct": 27.8,
    "p_l": 3.9,
    "balanco": "2026-09-30",
-   "preco_hoje": 42.14,
-   "var_desde_troca_pct": -1.2
+   "preco_hoje": 41.83,
+   "var_desde_troca_pct": -2.0
   },
   {
    "ticker": "VBBR3",
@@ -18,8 +18,8 @@
    "roe_pct": 27.9,
    "p_l": 5.1,
    "balanco": "2026-09-30",
-   "preco_hoje": 34.17,
-   "var_desde_troca_pct": 13.4
+   "preco_hoje": 34.31,
+   "var_desde_troca_pct": 13.9
   },
   {
    "ticker": "DIRR3",
@@ -28,8 +28,8 @@
    "roe_pct": 27.9,
    "p_l": 5.5,
    "balanco": "2026-09-30",
-   "preco_hoje": 10.34,
-   "var_desde_troca_pct": 18.3
+   "preco_hoje": 10.17,
+   "var_desde_troca_pct": 16.4
   },
   {
    "ticker": "POMO4",
@@ -38,8 +38,8 @@
    "roe_pct": 24.7,
    "p_l": 4.2,
    "balanco": "2026-09-30",
-   "preco_hoje": 3.78,
-   "var_desde_troca_pct": 4.4
+   "preco_hoje": 3.74,
+   "var_desde_troca_pct": 3.3
   },
   {
    "ticker": "BBSE3",
@@ -48,8 +48,8 @@
    "roe_pct": 68.2,
    "p_l": 7.8,
    "balanco": "2026-09-30",
-   "preco_hoje": 37.34,
-   "var_desde_troca_pct": 0.9
+   "preco_hoje": 38.16,
+   "var_desde_troca_pct": 3.2
   },
   {
    "ticker": "UGPA3",
@@ -58,8 +58,8 @@
    "roe_pct": 25.0,
    "p_l": 6.3,
    "balanco": "2026-09-30",
-   "preco_hoje": 32.47,
-   "var_desde_troca_pct": 3.5
+   "preco_hoje": 32.68,
+   "var_desde_troca_pct": 4.2
   },
   {
    "ticker": "PSSA3",
@@ -68,8 +68,8 @@
    "roe_pct": 22.0,
    "p_l": 7.6,
    "balanco": "2026-09-30",
-   "preco_hoje": 43.65,
-   "var_desde_troca_pct": -0.7
+   "preco_hoje": 45.5,
+   "var_desde_troca_pct": 3.5
   },
   {
    "ticker": "CMIG4",
@@ -78,8 +78,8 @@
    "roe_pct": 18.0,
    "p_l": 5.7,
    "balanco": "2026-09-30",
-   "preco_hoje": 11.32,
-   "var_desde_troca_pct": 3.5
+   "preco_hoje": 11.47,
+   "var_desde_troca_pct": 4.8
   },
   {
    "ticker": "CYRE3",
@@ -88,8 +88,8 @@
    "roe_pct": 15.0,
    "p_l": 4.1,
    "balanco": "2026-09-30",
-   "preco_hoje": 22.35,
-   "var_desde_troca_pct": 21.3
+   "preco_hoje": 22.99,
+   "var_desde_troca_pct": 24.7
   },
   {
    "ticker": "CXSE3",
@@ -98,14 +98,14 @@
    "roe_pct": 32.6,
    "p_l": 13.5,
    "balanco": "2026-09-30",
-   "preco_hoje": 20.52,
-   "var_desde_troca_pct": -0.2
+   "preco_hoje": 20.58,
+   "var_desde_troca_pct": 0.0
   }
  ],
  "analisadas": 42,
  "aprovadas_no_filtro": 32,
  "montada_em": "2026-11-21",
- "var_media_desde_troca_pct": 6.3,
+ "var_media_desde_troca_pct": 7.2,
  "proxima_troca": "2027-04-01",
  "teste": {
   "periodo": "abril/2018 a novembro/2026",
@@ -133,50 +133,50 @@
   "pior_queda_bova11_pct": -46.9
  },
  "precos": {
-  "PETR4": 42.14,
-  "VALE3": 57.19,
-  "ITUB4": 42.73,
-  "BBDC4": 16.07,
-  "BBAS3": 16.9,
-  "B3SA3": 17.23,
-  "ABEV3": 16.26,
-  "WEGE3": 49.87,
-  "PRIO3": 61.93,
-  "ITSA4": 14.09,
-  "SBSP3": 29.95,
-  "EQTL3": 38.46,
-  "RENT3": 34.65,
-  "SUZB3": 51.98,
-  "GGBR4": 25.89,
-  "RADL3": 16.98,
-  "RDOR3": 39.57,
-  "LREN3": 10.4,
-  "MGLU3": 10.59,
-  "TIMS3": 21.96,
-  "VIVT3": 35.0,
-  "CMIG4": 11.32,
-  "BBSE3": 37.34,
-  "CXSE3": 20.52,
-  "HYPE3": 24.39,
-  "UGPA3": 32.47,
-  "VBBR3": 34.17,
-  "ENEV3": 29.38,
-  "TOTS3": 37.44,
-  "RAIL3": 17.8,
-  "CMIN3": 5.21,
-  "CSAN3": 3.85,
-  "EGIE3": 26.45,
-  "CPFE3": 45.26,
-  "CSMG3": 62.9,
-  "FLRY3": 24.3,
-  "MULT3": 30.11,
-  "CYRE3": 22.35,
-  "DIRR3": 10.34,
-  "POMO4": 3.78,
-  "PSSA3": 43.65,
-  "KLBN4": 3.36,
-  "TAEE4": 13.86,
-  "SANB4": 13.72
+  "PETR4": 41.83,
+  "VALE3": 57.6,
+  "ITUB4": 43.82,
+  "BBDC4": 16.05,
+  "BBAS3": 16.68,
+  "B3SA3": 17.25,
+  "ABEV3": 16.02,
+  "WEGE3": 50.43,
+  "PRIO3": 63.05,
+  "ITSA4": 14.45,
+  "SBSP3": 30.18,
+  "EQTL3": 38.85,
+  "RENT3": 34.87,
+  "SUZB3": 53.06,
+  "GGBR4": 26.29,
+  "RADL3": 17.57,
+  "RDOR3": 39.93,
+  "LREN3": 10.28,
+  "MGLU3": 12.16,
+  "TIMS3": 22.61,
+  "VIVT3": 35.39,
+  "CMIG4": 11.47,
+  "BBSE3": 38.16,
+  "CXSE3": 20.58,
+  "HYPE3": 25.13,
+  "UGPA3": 32.68,
+  "VBBR3": 34.31,
+  "ENEV3": 29.92,
+  "TOTS3": 37.55,
+  "RAIL3": 17.97,
+  "CMIN3": 5.29,
+  "CSAN3": 3.95,
+  "EGIE3": 27.05,
+  "CPFE3": 44.55,
+  "CSMG3": 64.29,
+  "FLRY3": 24.08,
+  "MULT3": 30.87,
+  "CYRE3": 22.99,
+  "DIRR3": 10.17,
+  "POMO4": 3.74,
+  "PSSA3": 45.5,
+  "KLBN4": 3.37,
+  "TAEE4": 13.98,
+  "SANB4": 13.76
  },
  "teste_realizar_lucro": {
   "sem_realizar": {
