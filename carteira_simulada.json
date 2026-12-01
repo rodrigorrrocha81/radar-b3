@@ -1,6 +1,6 @@
 {
  "inicio": "2026-11-19",
- "ultimo_pregao": "2026-11-27",
+ "ultimo_pregao": "2026-11-30",
  "pendentes": [
   {
    "estrategia": "venda",
@@ -12,7 +12,7 @@
    "strike_protecao": 200.0,
    "largura": 15.0,
    "vencimento": "2027-01-15",
-   "sinal": "2026-11-27"
+   "sinal": "2026-11-30"
   }
  ],
  "abertas": [
@@ -30,8 +30,8 @@
    "entrada": "2026-11-23",
    "credito": 0.11,
    "qtd": 60.975609756097555,
-   "custo_zerar": 0.24,
-   "resultado": -7.93
+   "custo_zerar": 0.2,
+   "resultado": -5.49
   },
   {
    "estrategia": "venda",
@@ -47,8 +47,8 @@
    "entrada": "2026-11-23",
    "credito": 0.05,
    "qtd": 51.282051282051285,
-   "custo_zerar": 0.31,
-   "resultado": -13.33
+   "custo_zerar": 0.19,
+   "resultado": -7.18
   },
   {
    "estrategia": "venda",
@@ -64,8 +64,8 @@
    "entrada": "2026-11-23",
    "credito": 0.07,
    "qtd": 147.05882352941177,
-   "custo_zerar": 0.75,
-   "resultado": -100.0
+   "custo_zerar": 0.7,
+   "resultado": -92.65
   },
   {
    "estrategia": "venda",
@@ -81,8 +81,8 @@
    "entrada": "2026-11-23",
    "credito": 0.2,
    "qtd": 64.51612903225806,
-   "custo_zerar": 1.73,
-   "resultado": -98.71
+   "custo_zerar": 1.36,
+   "resultado": -74.84
   },
   {
    "estrategia": "venda",
@@ -98,8 +98,8 @@
    "entrada": "2026-11-23",
    "credito": 0.12,
    "qtd": 158.73015873015873,
-   "custo_zerar": 0.21,
-   "resultado": -14.29
+   "custo_zerar": 0.22,
+   "resultado": -15.87
   },
   {
    "estrategia": "compra",
@@ -112,8 +112,8 @@
    "entrada": "2026-11-25",
    "preco_entrada": 2.2,
    "qtd": 45.43181818181818,
-   "valor_un": 1.56,
-   "resultado": -29.16
+   "valor_un": 1.53,
+   "resultado": -30.52
   }
  ],
  "fechadas": []
