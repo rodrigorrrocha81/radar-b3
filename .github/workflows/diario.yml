@@ -1,8 +1,9 @@
 name: Atualização diária
 on:
-  schedule:
-    - cron: "17 22 * * 1-5"   # 19h17 de Brasília: preços das ações do dia
-    - cron: "17 11 * * 2-6"   # 8h17 de Brasília do dia seguinte: arquivo oficial da B3 do pregão anterior (opções, carteira simulada, queda geral)
+  # CONGELADO a pedido do Rodrigo em 02/12/2026: para voltar, apague o "#" das 3 linhas abaixo.
+  # schedule:
+  #   - cron: "17 22 * * 1-5"   # 19h17 de Brasília: preços das ações do dia
+  #   - cron: "17 11 * * 2-6"   # 8h17 de Brasília do dia seguinte: arquivo oficial da B3 do pregão anterior (opções, carteira simulada, queda geral)
   workflow_dispatch:
 permissions:
   contents: write
